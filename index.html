@@ -1,0 +1,940 @@
+
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXORA </title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <!-- خطوط Google Fonts فاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+   <link rel="icon" href="images/icon.jpg">
+
+</head>
+<body>
+<!-- ===== الشريط العلوي ===== -->
+<header class="site-header">
+    <div class="logo">LUXORA <span>perfumes</span></div>
+
+<input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="menu-indicator">
+    <i class="fas fa-bars"></i>
+</label>
+
+    <nav class="nav-container">
+        <ul class="nav-list">
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+    
+            <input type="checkbox" id="col-toggle" hidden>
+
+            <label for="col-toggle" class="dropdown-toggle">
+            Collection
+            <span class="dropdown-arrow">
+            <i class="fas fa-chevron-down"></i>
+            </span>
+            </label>
+
+        <ul class="dropdown-menu">
+        <li><a href="#">Luxury Perfume</a></li>
+        <li><a href="#">Fresh Cologne</a></li>
+        <li><a href="#">Pure Oil Extrait</a></li>
+        <li><a href="#">Oud Collection</a></li>
+        <li><a href="#">Limited Editions</a></li>
+    </ul>
+</li>
+            <li><a href="#">About</a></li>
+
+            <li class="dropdown">
+    
+    <input type="checkbox" id="ing-toggle" hidden>
+
+    <label for="ing-toggle" class="dropdown-toggle">
+        Ingredients
+        <span class="dropdown-arrow">
+            <i class="fas fa-chevron-down"></i>
+        </span>
+    </label>
+
+    <ul class="dropdown-menu">
+                    <li><a href="#">Natural Oils</a></li>
+                    <li><a href="#">Synthetic Notes</a></li>
+                    <li><a href="#">Sourcing &amp; Ethics</a></li>
+                    <li><a href="#">Sustainability</a></li>
+    </ul>
+</li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-icons">
+
+        <!-- ===== Search Widget ===== -->
+        <div class="search-widget">
+            <div class="search-bar">
+                <input
+                    type="text"
+                    class="search-input"
+                    placeholder="Search fragrances..."
+                    autocomplete="off"
+                />
+            </div>
+            <button class="search-trigger" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <i class="far fa-user"></i>
+        <i class="fas fa-shopping-bag"></i>
+    </div>
+</header>
+<!-- ===== قسم الـ HERO ===== -->
+<div class="hero" id="hero-section">
+
+    <!-- المحتوى النصي -->
+    <div class="hero-content">
+        <div class="subtitle">Luxury Fragrance</div>
+        <h1>
+            <span class="line">A Scent</span>
+            <span class="line">Beyond</span>
+            <span class="script">Memory</span>
+        </h1>
+        <p>Timeless scents crafted with rare ingredients for unforgettable moments.</p>
+
+        <div class="hero-buttons">
+            <button class="btn-primary">
+                Explore Collection <i class="fas fa-arrow-right"></i>
+            </button>
+            <button class="btn-secondary">
+                <i class="fas fa-play"></i> Watch the Essence
+            </button>
+        </div>
+
+        <!-- الرائحة والنوتات -->
+        <div class="scent-notes">
+            <div class="line"></div>
+            <span>Scent Notes</span>
+            <div class="note-item one"><i class="fas fa-seedling"></i> Vanilla</div>
+            <div class="note-item two"><i class="fas fa-feather-alt"></i> Musk</div>
+            <div class="note-item three"><i class="fas fa-rose"></i> Rose</div>
+        </div>
+    </div>
+
+    <!-- الجسيمات المتطايرة -->
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div> 
+
+    <!-- أيقونات السوشيال ميديا -->
+    <div class="social-icons">
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+    </div>
+</div>
+
+<!-- ===== زر التمرير العائم ===== -->
+<span id="top"></span>
+<button class="scroll-fab" id="scrollFab" aria-label="Scroll">
+    <div class="fab-ring-gradient"></div>
+    <svg class="fab-ring" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <path id="circle-path" d="M 50,50 m -34,0 a 34,34 0 1,1 68,0 a 34,34 0 1,1 -68,0"/>
+        </defs>
+        <text class="fab-text">
+            <textPath href="#circle-path" startOffset="0%">SCROLL DOWN · SCROLL DOWN · </textPath>
+        </text>
+    </svg>
+    <a href="#hero-section">
+        <span class="fab-arrow" id="fabArrow">
+            <i class="fas fa-chevron-up"></i>
+        </span>
+    </a>
+</button>
+     <section class="luxora-about">
+
+        <!-- الجانب الأيسر: الصورة مع الإطار -->
+<div class="about-image-wrapper">
+    <div class="about-3d-scene">
+        <div class="frame"></div>
+        <div class="about-image"></div>
+    </div>
+    
+    <div class="floating-card card-top-right">
+        <div class="card-icon">
+               <div class="lx-card-icon">⭐</div>
+        </div>
+        <div class="card-info">
+            <span class="card-label">Rating</span>
+            <span class="card-value">4.9 / 5.0</span>
+            <div class="lx-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+        </div>
+    </div>
+
+    <div class="floating-card card-bottom-left">
+        <img src="images/avatar.png" alt="Perfumer" class="card-avatar">
+        <div class="card-info">
+            <span class="card-name">Sophia Laurent</span>
+            <span class="card-title">Master Perfumer</span>
+     
+        </div>
+    </div>
+</div>
+
+        <!-- الجانب الأيمن: النص -->
+        <div class="about-content">
+            <span class="subtitle">LUXORA ESSENCE</span>
+            <h2>
+                Quality fragrance is
+                <span>the most important thing in our life</span>
+                </h2>
+              <div class="lx-divider"></div>
+                <p>
+                Every drop is a masterpiece, crafted from the rarest ingredients
+                and infused with timeless elegance. Experience a scent that 
+                transcends the ordinary and becomes part of your story.
+            </p>
+            <button class="btn-primary-2">
+                Discover Our Story <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+
+    </section>
+
+      <section class="luxora-services">
+        <div class="services-header">
+            <span class="subtitle">LUXORA SIGNATURE</span>
+            <h2>Our <span class="gold-text">Services</span></h2>
+            <p>Explore the elements that define our legacy of excellence, from rare ingredients to personalized experiences.</p>
+        </div>
+
+      <div class="services-grid">
+            <div class="service-item"><i class="fas fa-mortar-pestle"></i> Handcrafted Blends</div>
+            <div class="service-item"><i class="fas fa-leaf"></i> Rare Ingredients</div>
+            <div class="service-item"><i class="fas fa-gem"></i> Luxury Packaging</div>
+            <div class="service-item"><i class="fas fa-plane"></i> Worldwide Delivery</div>
+            <div class="service-item"><i class="fas fa-user-tie"></i> Master Perfumers</div>
+            <div class="service-item"><i class="fas fa-pen-fancy"></i> Personalized Scent</div>
+        </div>
+    </section>
+
+<section class="perfume-showcase">
+    <div class="luxury-card">
+
+        <div class="card-content-left">
+            <span class="subtitle-2">LUXORA EXHIBIT</span>
+            <h2 class="main-title">
+                Explore the
+                <span>Luxury Collection</span>
+            </h2>
+            <div class="lx-divider"></div>
+            <p class="description-2">
+                Experience a curation of our most prestigious perfumes, where each scent is a journey of rare ingredients.
+            </p>
+            <button class="btn-primary-card">
+                Discover More <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <div class="card-gallery-right">
+            <div class="perfume-carousel">
+                <div class="perfume-disc disc-1">
+                    <img src="images/sec1.jpg" alt="Rose Elegance">
+                </div>
+                <div class="perfume-disc disc-2">
+                    <img src="images/loop1.jpg" alt="Amber Gold">
+                </div>
+                <div class="perfume-disc disc-3">
+                    <img src="images/loop2.jpg" alt="Noir Passion">
+                </div>
+                <div class="perfume-disc disc-4">
+                    <img src="images/loop3.jpg" alt="Pure Oud">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="organic-essence-section">
+  <div class="cosmic-bg">
+    <div class="sparkle s1"></div>
+    <div class="sparkle s2"></div>
+    <div class="sparkle s3"></div>
+    <div class="sparkle s4"></div>
+
+    <svg class="constellation-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <path d="M 10,20 L 30,40 L 50,35 L 70,60 L 90,45"
+            fill="none"
+            stroke="rgba(217, 169, 140, 0.22)"
+            stroke-width="0.5"
+            stroke-dasharray="2 2"/>
+    </svg>
+  </div>
+
+  <div class="essence-container">
+
+    <!-- LEFT -->
+    <div class="essence-text-side">
+      <p class="essence-eyebrow">LUXORA SIGNATURE · ROYAL COLLECTION</p>
+
+      <h2 class="essence-title">
+        Timeless <br>
+        <span class="essence-subtitle">Perfume Essence</span>
+      </h2>
+
+      <p class="essence-description">
+        Discover a world of refined fragrance artistry, where rare ingredients,
+        elegant composition, and timeless sophistication come together to create
+        scents that leave a lasting signature.
+      </p>
+
+      <div class="essence-meta">
+        <div class="essence-meta-item">
+          <span class="meta-value">18+</span>
+          <span class="meta-label">Exclusive Fragrances</span>
+        </div>
+
+        <div class="essence-meta-item">
+          <span class="meta-value">100%</span>
+          <span class="meta-label">Premium Ingredients</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="essence-visual-side">
+
+      <div class="perfume-bottle-wrapper">
+        <img src="images/25spIkbEsTXth.png" alt="Luxury Perfume Bottle">
+      </div>
+
+      <div class="bottle-glow"></div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="luxora-timeline-section">
+    <div class="timeline-container">
+        <!-- العنوان -->
+        <div class="timeline-header">
+            
+            <span class="timeline-eyebrow">LUXORA CRAFTSMANSHIP</span>
+            <h2 class="timeline-title">
+                The Journey <span>of Essence</span>
+            </h2>
+            <p class="timeline-description">
+                From raw harvest to the final drop, every step is a testament
+                to patience, precision, and passion.
+            </p>
+        </div>
+
+        <!-- الخط الزمني -->
+        <div class="timeline">
+            <!-- النقطة 1 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <span class="dot-number">01</span>
+                </div>
+                <div class="timeline-content">
+                    <h3>Harvest</h3>
+                    <p>Hand-picked from organic farms at dawn.</p>
+                    <span class="timeline-meta">Season: Spring</span>
+                </div>
+            </div>
+
+            <!-- النقطة 2 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <span class="dot-number">02</span>
+                </div>
+                <div class="timeline-content">
+                    <h3>Extraction</h3>
+                    <p>Cold-pressed to preserve the purest essence.</p>
+                    <span class="timeline-meta">Duration: 48h</span>
+                </div>
+            </div>
+
+            <!-- النقطة 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <span class="dot-number">03</span>
+                </div>
+                <div class="timeline-content">
+                    <h3>Maceration</h3>
+                    <p>Aged in oak barrels for 180 days.</p>
+                    <span class="timeline-meta">Process: Slow &amp; Steady</span>
+                </div>
+            </div>
+
+            <!-- النقطة 4 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <span class="dot-number">04</span>
+                </div>
+                <div class="timeline-content">
+                    <h3>Filtration</h3>
+                    <p>Triple-filtered through charcoal and silk.</p>
+                    <span class="timeline-meta">Purity: 99.9%</span>
+                </div>
+            </div>
+
+            <!-- النقطة 5 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <span class="dot-number">05</span>
+                </div>
+                <div class="timeline-content">
+                    <h3>Bottling</h3>
+                    <p>Hand-crafted crystal bottles, sealed with gold.</p>
+                    <span class="timeline-meta">Edition: Limited</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section">
+  <div class="gallery-grid">
+
+    <div class="gallery-cell">
+      <img src="images/download (13).jpg" alt="Gallery image 1" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/Louis Vuitton perfume creative ideas.jpg" alt="Gallery image 2" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download (14).jpg" alt="Gallery image 3" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download.jpg" alt="Gallery image 4" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download2.jpg" alt="Gallery image 5" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download5.jpg" alt="Gallery image 6" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download4.jpg" alt="Gallery image 7" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-basket"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+    <div class="gallery-cell">
+      <img src="images/download3.jpg" alt="Gallery image 8" loading="lazy">
+      <div class="gallery-overlay">
+        <a href="#" class="icon-btn icon-cart" aria-label="Add to cart" title="Add to cart"><i class="fas fa-shopping-basket"></i></a>
+        <a href="#" class="icon-btn icon-wish" aria-label="Add to wishlist" title="Add to wishlist"><i class="fas fa-heart"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="luxora-testimonial-section">
+    <!-- فيديو الخلفية -->
+    <video class="testimonial-bg-video" autoplay muted loop playsinline>
+        <source src="images/v3.mp4" type="video/mp4">
+    </video>
+
+    <!-- طبقة التغطية الشفافة -->
+    <div class="testimonial-overlay"></div>
+
+    <!-- المحتوى -->
+    <div class="testimonial-content">
+
+        <!-- العنوان -->
+        <div class="testimonial-header">
+            <span class="testimonial-eyebrow">LUXORA TESTIMONIALS</span>
+            <h2 class="testimonial-title">
+                People Says <span>About Luxora</span>
+            </h2>
+            <p class="testimonial-description">
+                Every fragrance leaves an impression. Here is what our collectors
+                say about their journey with Luxora.
+            </p>
+        </div>
+
+        <!-- الاقتباس -->
+        <div class="testimonial-quote-wrapper">
+            <!-- <span class="quote-icon"><i class="fas fa-quote-left"></i></span> -->
+
+            <p class="testimonial-quote">
+                From the very first spray, I knew this was different. The depth
+                of the scent, the longevity, the elegance of the bottle itself —
+                everything speaks of true craftsmanship. Luxora isn't just a
+                perfume, it's a signature.
+            </p>
+<!-- 
+            <div class="testimonial-author">
+                <img src="images/client1.jpg" alt="Terens Smith" class="author-avatar">
+                <div class="author-info">
+                    <h4 class="author-name">Terens Smith</h4>
+                    <span class="author-role">Loyal Collector</span>
+                </div>
+            </div> -->
+        </div>
+
+    </div>
+</section>
+
+<section class="luxora-blob-section">
+    <div class="blob-section-header">
+        <h2 class="blob-section-title">Blog <span>Posts</span></h2>
+        <p class="blob-section-description">
+            Stories of craftsmanship, rare ingredients, and the art behind
+            every Luxora fragrance.
+        </p>
+    </div>
+
+    <div class="blob-cards-container">
+
+        <div class="blob-card b-card-1">
+            <img src="images/sec21.jpg" alt="Pure Essence" class="blob-card-img">
+            <div class="blob-card-content">
+            </div>
+        </div>
+
+        <div class="blob-card b-card-2">
+            <img src="images/sec22.jpg" alt="Unique Design" class="blob-card-img">
+            <div class="blob-card-content">
+            </div>
+        </div>
+
+        <div class="blob-card b-card-3">
+            <img src="images/sec23.jpg" alt="Royal Heritage" class="blob-card-img">
+            <div class="blob-card-content">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="luxora-contact-section">
+
+    <div class="contact-wrapper">
+
+        <!-- ===== الجانب الأيسر: المعلومات ===== -->
+        <div class="contact-left">
+
+            <span class="brands-eyebrow subtitle">LUXORA · GET IN TOUCH</span>
+
+            <h2 class="brands-title" style="font-size:58px; margin-bottom:16px;">
+                Begin Your <span>  Journey</span>
+            </h2>
+
+            <p class="brands-description">
+                Connect with us to discover your signature scent or to learn more about our philosophy and artisanal approach to perfumery.
+            </p>
+
+            <div class="contact-info-list">
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </div>
+                    <div>
+                        <span class="contact-info-label">EMAIL</span>
+                        <span class="contact-info-value">hello@luxora.com</span>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <span class="contact-info-label">ATELIER</span>
+                        <span class="contact-info-value">Rue de la Paix 12<br>Paris, France</span>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </div>
+                    <div>
+                        <span class="contact-info-label">FOLLOW US</span>
+                        <span class="contact-info-value">@luxora</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- خريطة Google Maps -->
+            <div class="contact-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937604!2d2.3292!3d48.8698!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e37d8679d41%3A0x67d030b6b88a6e6a!2sRue%20de%20la%20Paix%2C%20Paris!5e0!3m2!1sen!2sfr!4v1234567890"
+                    width="100%"
+                    height="220"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Luxora Atelier Location">
+                </iframe>
+            </div>
+
+        </div>
+
+        <!-- ===== الجانب الأيمن: الفورم ===== -->
+        <div class="contact-right">
+
+            <div class="contact-form">
+
+                <div class="form-group">
+                    <label class="form-label">NAME</label>
+                    <input type="text" class="form-input" placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">EMAIL</label>
+                    <input type="email" class="form-input" placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">MESSAGE</label>
+                    <textarea class="form-input form-textarea" placeholder="Tell us about your olfactory preferences..."></textarea>
+                </div>
+
+                <button class="form-submit ">
+                    <span>SEND MESSAGE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="luxora-footer">
+    <div class="footer-glow"></div>
+    <div class="footer-container">
+        <!-- العمود 1: الشعار والوصف -->
+        <div class="footer-col footer-brand">
+            <div class="footer-logo">LUXORA <span>perfumes</span></div>
+            <p class="footer-description">
+                Timeless scents crafted with rare ingredients 
+                for unforgettable moments. Experience the essence 
+                of luxury in every drop.
+            </p>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <!-- العمود 2: روابط سريعة -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Collection</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Ingredients</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- العمود 3: الخدمات -->
+        <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="#">Eau de Parfum</a></li>
+                <li><a href="#">Eau de Toilette</a></li>
+                <li><a href="#">Extrait de Parfum</a></li>
+                <li><a href="#">Oud Collection</a></li>
+                <li><a href="#">Limited Editions</a></li>
+            </ul>
+        </div>
+
+        <!-- العمود 4: معلومات الاتصال -->
+        <div class="footer-col footer-contact">
+            <h4>Get in Touch</h4>
+            <ul>
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Luxury Avenue, Paris, France</span>
+                </li>
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+33 (0) 1 23 45 67 89</span>
+                </li>
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    <span>info@luxoraperfumes.com</span>
+                </li>
+                <li>
+                    <i class="fas fa-clock"></i>
+                    <span>Mon–Sat: 9:00 AM – 8:00 PM</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- الخط الفاصل -->
+    <div class="footer-divider"></div>
+
+    <!-- الجزء السفلي (حقوق النشر) -->
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 <span>Luxora Perfumes</span>. All Rights Reserved.
+            <span class="footer-separator">|</span>
+            <a href="#">Privacy Policy</a>
+            <span class="footer-separator">|</span>
+            <a href="#">Terms of Service</a>
+            <span class="footer-separator">|</span>
+            <a href="#">Sitemap</a>
+        </p>
+        <p class="footer-credit">
+            Crafted with <i class="fas fa-heart" style="color: #c9a84c;"></i> by Luxora Team
+        </p>
+    </div>
+</footer>
+
+
+
+<script>
+(function () {
+    /* ===== Sections reveal ===== */
+    const sections = document.querySelectorAll('.luxora-about, .luxora-services');
+
+    const sectionObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                } else {
+                    /* إذا تبين الأنيميشن يعيد نفسه عند الرجوع */
+                    entry.target.classList.remove('in-view');
+                }
+            });
+        },
+        {
+            threshold: 0.3
+        }
+    );
+
+    sections.forEach(section => sectionObserver.observe(section));
+
+(function () {
+    const revealEls = document.querySelectorAll(
+        '.luxora-services .services-header .subtitle, ' +
+        '.luxora-services .services-header h2, ' +
+        '.luxora-services .services-header p, ' +
+        '.luxora-services .service-item'
+    );
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {       
+            entry.target.classList.add('in-view');   
+        } else {                             
+            entry.target.classList.remove('in-view'); 
+        }
+    });
+}, {
+    threshold: 0.3   // ← هنا تتحكم بـ "متى" يعتبر العنصر داخل الشاشة (30% منه ظاهر)
+});
+
+    revealEls.forEach(el => observer.observe(el));
+})();
+    /* ===== Header scroll behavior ===== */
+    const header = document.querySelector('.site-header');
+    const hero = document.querySelector('.hero');
+
+    if (header && hero) {
+        const toggleHeaderState = () => {
+            const heroBottom = hero.offsetTop + hero.offsetHeight;
+            const scrollY = window.scrollY + 80;
+
+            if (scrollY >= heroBottom) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        };
+
+        toggleHeaderState();
+        window.addEventListener('scroll', toggleHeaderState, { passive: true });
+        window.addEventListener('resize', toggleHeaderState);
+    }
+})();
+
+document.addEventListener('DOMContentLoaded', () => {
+    const leftContent = document.querySelector('.card-content-left');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('in-view');
+            } else {
+                entry.target.classList.remove('in-view');
+            }
+        });
+    }, {
+        threshold: 0.3
+    });
+
+    if (leftContent) {
+        observer.observe(leftContent);
+    }
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  const section = document.querySelector(".organic-essence-section");
+
+  if (!section) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        section.classList.add("in-view");
+        section.classList.remove("out-view");
+      } else {
+        section.classList.remove("in-view");
+        section.classList.add("out-view");
+      }
+    });
+  }, {
+    threshold: 0.35
+  });
+
+  observer.observe(section);
+});
+
+// تفعيل أنيميشن ظهور كل عنصر Timeline لما يوصل للشاشة
+document.addEventListener('DOMContentLoaded', function () {
+    const timelineItems = document.querySelectorAll('.timeline-item');
+ 
+    if (!timelineItems.length) return;
+ 
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                } else {
+                    entry.target.classList.remove('in-view'); // يختفي عند الخروج ويرجع يظهر عند الدخول مجددًا
+                }
+            });
+        },
+        {
+            threshold: 0.3, // يظهر العنصر لما يدخل 30% منه للشاشة
+            rootMargin: '0px 0px -50px 0px'
+        }
+    );
+ 
+    timelineItems.forEach((item) => observer.observe(item));
+});
+ 
+
+ document.addEventListener('DOMContentLoaded', function () {
+    const section = document.querySelector('.luxora-testimonial-section');
+ 
+    if (!section) return;
+ 
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                } else {
+                    entry.target.classList.remove('in-view');
+                }
+            });
+        },
+        {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        }
+    );
+ 
+    observer.observe(section);
+});
+ 
+ document.addEventListener('DOMContentLoaded', function () {
+    const contactSection = document.querySelector('.luxora-contact-section');
+
+    if (!contactSection) return;
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    contactSection.classList.add('in-view');
+                } else {
+                    contactSection.classList.remove('in-view');
+                }
+            });
+        },
+        {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        }
+    );
+
+    observer.observe(contactSection);
+});
+</script>
+
+
+
+
+</body>
+</html>
